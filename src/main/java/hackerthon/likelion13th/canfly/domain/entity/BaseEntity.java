@@ -19,6 +19,7 @@ public abstract class BaseEntity {
     @Column(updatable = false) // 수정시 관여x
     private LocalDateTime createdAt;
 
+    // 나 수정좀 할게~
     @UpdateTimestamp
     @Column(insertable = false) // 삽입시 관여x
     private LocalDateTime updatedAt;
